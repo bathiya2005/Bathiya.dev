@@ -10,6 +10,7 @@ export interface Experience {
   description: string;
   technologies: string[];
   location: string;
+  serviceLetter?: string;
 }
 
 export interface Certificate {
@@ -58,6 +59,7 @@ export const experiences: Experience[] = [
       "Gained practical experience in software development and problem solving through various projects. Developed strong coding skills and collaborated with team members to deliver high-quality results.",
     technologies: ["React", "Next.js", "WordPress", "Node.js", "MySQL"],
     location: "Colombo, Sri Lanka",
+    serviceLetter: "/service-letters/99x-service-letter.pdf",
   },
   {
     id: "3",
@@ -124,7 +126,7 @@ export const education: Education[] = [
       "Completed Diploma in Information Technology at IMS Campus, gaining comprehensive knowledge in software development, database management and system integration.",
     grade: "First Class Honors",
     hasTranscript: true,
-    transcriptPath: "/transcripts/IMS CAMPUS - 0706.pdf",
+    transcriptPath: "/transcripts/IMS CAMPUS - 0705.pdf",
   },
   {
     id: "3",
@@ -158,7 +160,7 @@ export const featuredProjects: FeaturedProject[] = [
     image: "/projects/pos-system.png",
     techStack: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
     liveUrl: "",
-    githubUrl: "https://github.com/dulanjaya2005",
+    githubUrl: "https://github.com/bathiya2005",
     featured: true,
   },
   {
@@ -169,7 +171,7 @@ export const featuredProjects: FeaturedProject[] = [
     image: "/projects/fuel-track.png",
     techStack: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
     liveUrl: "",
-    githubUrl: "https://github.com/dulanjaya2005",
+    githubUrl: "https://github.com/bathiya2005",
     featured: true,
   },
   {
@@ -180,7 +182,7 @@ export const featuredProjects: FeaturedProject[] = [
     image: "/projects/travel-website.png",
     techStack: ["HTML", "CSS", "JavaScript"],
     liveUrl: "",
-    githubUrl: "https://github.com/dulanjaya2005",
+    githubUrl: "https://github.com/bathiya2005",
     featured: true,
   },
   {
@@ -191,7 +193,7 @@ export const featuredProjects: FeaturedProject[] = [
     image: "/projects/campus-website.png",
     techStack: ["Next.js", "React", "Tailwind CSS"],
     liveUrl: "",
-    githubUrl: "https://github.com/dulanjaya2005",
+    githubUrl: "https://github.com/bathiya2005",
     featured: true,
   },
   {
@@ -202,7 +204,7 @@ export const featuredProjects: FeaturedProject[] = [
     image: "/projects/alona-website.png",
     techStack: ["Next.js", "MySQL", "React", "Tailwind CSS"],
     liveUrl: "",
-    githubUrl: "https://github.com/dulanjaya2005",
+    githubUrl: "https://github.com/bathiya2005",
     featured: true,
   },
   {
@@ -213,7 +215,7 @@ export const featuredProjects: FeaturedProject[] = [
     image: "/projects/dansal-tracking.png",
     techStack: ["Next.js", "React", "Tailwind CSS"],
     liveUrl: "",
-    githubUrl: "https://github.com/dulanjaya2005",
+    githubUrl: "https://github.com/bathiya2005",
     featured: false,
   },
 ];

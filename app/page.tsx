@@ -193,7 +193,7 @@ export default function HomePage() {
                   />
                 </Link>
                 <a
-                  href="public/dulanjaya_cv.pdf"
+                  href="/bathiya_cv.pdf"
                   download
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-border hover:border-primary/50 hover:bg-primary/5 font-semibold text-sm transition-all duration-300"
                 >
@@ -222,7 +222,7 @@ export default function HomePage() {
                     <Github size={18} />
                   </a>
                   <a
-                    href="https://linkedin.com"
+                    href="https://linkedin.com/in/bathiya-nethsara"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="p-2 rounded-lg hover:bg-secondary transition-colors text-muted-foreground hover:text-foreground"
