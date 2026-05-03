@@ -152,7 +152,7 @@ export default function AboutClient() {
               Who I Am
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-             I'm a passionate Software Engineer based in Sri Lanka, specializing in modern web development. With over 3 years of hands-on experience, I build scalable, performant and visually compelling digital products.
+             I&apos;m a passionate Software Engineer based in Sri Lanka, specializing in modern web development. With over 3 years of hands-on experience, I build scalable, performant and visually compelling digital products.
 
 My expertise spans the full stack — from crafting pixel-perfect UIs with React and Next.js, to architecting robust backend systems with Node.js and MySQL.
 
